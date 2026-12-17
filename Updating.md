@@ -1,0 +1,31 @@
+## How to update
+
+1. Stop the server.
+2. Delete the old BetterLANBroadcasterX file and put the new one in its place.
+3. Start the server.
+
+Your `config.yml` is kept. New settings use their default value until you change them.
+
+Since version 2.2.0, the console and administrators are told when a new version is available. To turn this off, set `update-check: false`.
+
+## From 2.0.0 or 2.1.0
+
+These versions came with broadcasting turned off, and your configuration still says so. Run `/blb start` once.
+
+Older messages may be in Portuguese for the same reason. Set `language: auto` to follow your system, or choose another [language](Configuration#languages).
+
+From 2.0.0, also delete the old file by hand: Paper and Folia had their own files, and now there is only one for the whole Bukkit family.
+
+## From 1.x (Velocity)
+
+Version 2 is a different plugin for Velocity, so your settings are not imported.
+
+1. Delete the old `BetterLANBroadcaster` file. With both installed, your server is announced twice.
+2. Copy what you need from `plugins/betterlanbroadcaster/config.yml` to `plugins/betterlanbroadcasterx/config.yml`.
+3. Replace the permission `betterlanbroadcaster.admin` with `betterlanbroadcasterx.admin`.
+
+The commands `setmotd`, `setdelay`, `setport`, `setinterface` and `debug` no longer exist. Use `/blb menu`, or edit the file and run `/blb reload`.
+
+## What is new in each version
+
+See the [releases](https://github.com/GabiFurBR/BetterLANBroadcaster-X/releases).

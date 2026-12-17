@@ -1,0 +1,1 @@
+[Modrinth](https://modrinth.com/plugin/betterlanbroadcaster-x) · [GitHub](https://github.com/GabiFurBR/BetterLANBroadcaster-X) · [Issues](https://github.com/GabiFurBR/BetterLANBroadcaster-X/issues) · GPL-3.0

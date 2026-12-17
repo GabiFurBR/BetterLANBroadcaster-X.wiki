@@ -1,0 +1,78 @@
+Tudo funciona sem mexer na configuração. Edite só se quiser algo diferente.
+
+## Onde fica o arquivo
+
+| Plataforma | Arquivo |
+| :--- | :--- |
+| Bukkit, Spigot, Paper, Purpur, Folia, BungeeCord, Waterfall | `plugins/BetterLANBroadcasterX/config.yml` |
+| Velocity | `plugins/betterlanbroadcasterx/config.yml` |
+| Sponge, Fabric, NeoForge | `config/betterlanbroadcasterx/config.yml` |
+
+Depois de editar, use `/blb reload`. Se o arquivo tiver um erro, o BLBX continua com as configurações anteriores, avisa o que está errado e nunca sobrescreve o seu arquivo. Se o erro já estiver lá quando o servidor ligar, o BLBX fica desativado até você corrigir e reiniciar.
+
+Quase tudo também pode ser mudado dentro do jogo. Veja [[Comandos e menu|Comandos-e-menu]].
+
+## Configurações comuns
+
+| Opção | Padrão | O que faz |
+| :--- | :--- | :--- |
+| `motd` | `"A Minecraft Server"` | Texto que aparece para os jogadores. Veja [O MOTD](#o-motd). |
+| `broadcast-enabled` | `true` | Começa a transmitir junto com o servidor. |
+| `broadcast-port` | `0` | Porta em que os jogadores entram. `0` ou `auto` detecta sozinho. |
+| `language` | `auto` | Idioma das mensagens. `auto` segue o sistema operacional. |
+| `update-check` | `true` | Avisa o console e os administradores quando sai uma versão nova. |
+| `broadcast-delay-ms` | `1500` | Tempo entre os anúncios, de 50 a 86400000 ms. |
+| `debug` | `false` | Escreve mais detalhes no console. |
+| `metrics-enabled` | `true` | Dados anônimos de uso no [bStats](https://bstats.org/plugin/velocity/BetterLANBroadcaster%20Velocity/34465). Só são coletados no Velocity. |
+
+## O MOTD
+
+```yaml
+motd: "&aMeu Servidor &7({online}/{max})"
+```
+
+- `{online}` e `{max}` viram a quantidade de jogadores.
+- Os códigos de cor com `&` funcionam em todas as plataformas: `&a` é verde, `&l` é negrito.
+- As tags do [MiniMessage](https://docs.advntr.dev/minimessage/format.html), como `<red>`, funcionam no Paper, Purpur, Folia, Velocity e Sponge.
+- A lista de LAN só aceita as 16 cores clássicas do Minecraft. Qualquer outra vira a mais parecida.
+
+Quem já está com a lista aberta continua vendo o texto antigo. É preciso sair da tela Multijogador e abrir de novo.
+
+## Escolher a placa de rede
+
+Por padrão, o BLBX anuncia em todas as placas que dá para usar, incluindo VPNs. Placas que aparecem depois, como uma VPN que você acabou de abrir, entram em até 15 segundos.
+
+Para ver as suas placas, use `/blb interfaces`. Você pode indicar uma placa pelo nome, pela descrição ou pelo endereço IPv4.
+
+Usar só uma placa:
+
+```yaml
+network-interface: "192.168.0.10"
+```
+
+Usar todas, menos algumas:
+
+```yaml
+network-interface: auto
+network-interface-exclude:
+  - "Radmin VPN"
+  - "172.17.0.1"
+```
+
+O texto precisa ser exatamente igual, mas maiúsculas e minúsculas não fazem diferença.
+
+## Idiomas
+
+O BLBX vem com 18 idiomas: `en-US`, `pt-BR`, `pt-PT`, `es-ES`, `es-MX`, `fr-FR`, `de-DE`, `it-IT`, `nl-NL`, `pl-PL`, `ru-RU`, `uk-UA`, `tr-TR`, `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, `id-ID`.
+
+Para mudar uma mensagem, edite o arquivo do seu idioma na pasta `lang`, ao lado do `config.yml`, e use `/blb reload`.
+
+## Configurações avançadas
+
+O Minecraft só escuta nos valores padrão. **Mudar estas opções faz o servidor sumir da lista.**
+
+| Opção | Padrão |
+| :--- | :--- |
+| `multicast-address` | `"224.0.2.60"` |
+| `multicast-port` | `4445` |
+| `ttl` | `1` |

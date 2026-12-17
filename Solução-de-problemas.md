@@ -1,0 +1,64 @@
+## O servidor não aparece na lista
+
+Siga na ordem.
+
+### 1. O BLBX está transmitindo?
+
+Use `/blb status` no servidor.
+
+- **`STOPPED`**: use `/blb start`. Se você atualizou de uma versão antiga, sua configuração pode estar com a transmissão desligada.
+- **`FAILED`**: a última linha mostra o motivo. O BLBX tenta de novo a cada 10 segundos, então uma rede que ainda não estava pronta se resolve sozinha.
+- **`RUNNING`**: do lado do servidor está tudo certo. Continue abaixo.
+
+### 2. Está usando a placa certa?
+
+No `/blb status`, as interfaces ativas precisam incluir a rede em que os jogadores estão, por exemplo `192.168.0.10`. Se não incluir, veja [Escolher a placa de rede](Configuração#escolher-a-placa-de-rede).
+
+### 3. O jogador consegue entrar pelo IP?
+
+No computador do jogador, adicione o servidor pelo IP local, por exemplo `192.168.0.10:25565`.
+
+- **Não conecta:** o problema não é o BLBX. Confira o firewall do servidor e deixe o `server-ip` do `server.properties` vazio. Com `127.0.0.1`, só o próprio computador consegue entrar.
+- **Conecta, mas não aparece na lista:** algo está bloqueando o anúncio. Continue abaixo.
+
+### 4. Algo está bloqueando o anúncio?
+
+Os anúncios são pacotes UDP multicast para `224.0.2.60`, porta `4445`.
+
+- **Firewall no computador do jogador:** permita que o Java receba conexões na porta UDP 4445. No Windows, deixe também a rede como **Particular**, e não Pública.
+- **Wi-Fi:** redes de convidados e a opção do roteador chamada "isolamento de AP" ou "isolamento de clientes" impedem que os aparelhos se vejam.
+- **Redes diferentes:** os anúncios não passam por roteadores nem entre VLANs.
+
+## Funciona na LAN, mas não pela VPN
+
+A VPN precisa transportar multicast. As que imitam uma rede local, como o Radmin VPN, costumam fazer isso. As que só encaminham tráfego, como Tailscale e WireGuard, não fazem.
+
+Abra a VPN nos dois computadores e confira se a placa dela aparece no `/blb status`.
+
+## Não funciona no Docker
+
+A rede padrão do Docker não deixa o multicast sair do contêiner. No Linux, rode o contêiner com `network_mode: host`.
+
+## O mesmo servidor aparece mais de uma vez
+
+O jogador está recebendo o anúncio por mais de uma rede, por exemplo pelo cabo e pela VPN. [Exclua a placa](Configuração#escolher-a-placa-de-rede) que você não quer.
+
+Se o BLBX está no proxy e também nos servidores atrás dele, tire dos servidores.
+
+## Os jogadores veem um MOTD antigo
+
+O Minecraft não atualiza um servidor que já está na lista. Saia da tela Multijogador e abra de novo. Pelo mesmo motivo, MOTD animado não funciona.
+
+## O servidor aparece, mas ninguém consegue entrar
+
+- Se você definiu o `broadcast-port` na mão, volte para `0` para usar a porta real.
+- Se o servidor fica atrás de um proxy, o BLBX precisa estar no proxy, e não no servidor.
+
+## Nada resolveu
+
+[Abra uma issue](https://github.com/GabiFurBR/BetterLANBroadcaster-X/issues) com:
+
+- o resultado de `/blb status` e `/blb interfaces`;
+- a plataforma, a versão do Minecraft e a versão do BLBX;
+- o sistema operacional, e se você usa VPN ou Docker;
+- a parte do log do console que fala do BetterLANBroadcasterX.
