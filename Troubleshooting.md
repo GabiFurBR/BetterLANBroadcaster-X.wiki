@@ -1,6 +1,8 @@
 ## The server does not appear in the list
 
-Go through these in order.
+Start with `/blb doctor`. In a few seconds it checks the points below that can be seen from the server and tells you what to fix. It cannot see the players' computers or the router, so if it finds nothing, continue from step 3.
+
+Or go through these in order.
 
 ### 1. Is BLBX broadcasting?
 

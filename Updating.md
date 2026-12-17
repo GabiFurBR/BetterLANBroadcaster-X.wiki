@@ -18,13 +18,13 @@ From 2.0.0, also delete the old file by hand: Paper and Folia had their own file
 
 ## From 1.x (Velocity)
 
-Version 2 is a different plugin for Velocity, so your settings are not imported.
+Version 2 is a different plugin with its own folder.
 
-1. Delete the old `BetterLANBroadcaster` file. With both installed, your server is announced twice.
-2. Copy what you need from `plugins/betterlanbroadcaster/config.yml` to `plugins/betterlanbroadcasterx/config.yml`.
+1. Delete the old `BetterLANBroadcaster` file. With both installed, your server is announced twice, and BLBX warns about it.
+2. Start the proxy. The first time, version 2.3.0 or newer copies your settings from `plugins/betterlanbroadcaster/config.yml`. The old file is not changed. A language that BLBX does not have becomes `auto`.
 3. Replace the permission `betterlanbroadcaster.admin` with `betterlanbroadcasterx.admin`.
 
-The commands `setmotd`, `setdelay`, `setport`, `setinterface` and `debug` no longer exist. Use `/blb menu`, or edit the file and run `/blb reload`.
+The commands `setmotd`, `setdelay`, `setport`, `setinterface` and `debug` are back since 2.3.0. See [[Commands and menu|Commands-and-menu]].
 
 ## What is new in each version
 

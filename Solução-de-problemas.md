@@ -1,6 +1,8 @@
 ## O servidor não aparece na lista
 
-Siga na ordem.
+Comece pelo `/blb doctor`. Em alguns segundos ele confere os pontos abaixo que dá para ver pelo servidor e diz o que corrigir. Ele não enxerga o computador dos jogadores nem o roteador, então, se não achar nada, continue a partir do passo 3.
+
+Ou siga na ordem.
 
 ### 1. O BLBX está transmitindo?
 

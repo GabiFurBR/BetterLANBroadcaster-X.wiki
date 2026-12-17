@@ -8,10 +8,25 @@ You can also write `/blbx` or `/betterlanbroadcaster`.
 | `/blb menu` | Opens the menu. Players only. |
 | `/blb start` | Starts broadcasting and keeps it on after a restart. |
 | `/blb stop` | Stops broadcasting and keeps it off after a restart. |
+| `/blb doctor` | Finds out why the server does not appear and tells you what to do. See [[Troubleshooting]]. |
 | `/blb status` | Shows whether it is running, the port, the adapters in use and the last error. |
-| `/blb interfaces` | Lists the network adapters and which ones are in use. |
+| `/blb interfaces` | Lists the network adapters in use or available. Add `all` to also see the ones that cannot be used. |
 | `/blb reload` | Applies changes made to `config.yml` and the language files. |
 | `/blb info` | Shows the version and the platform. |
+
+### Changing settings
+
+Since 2.3.0 every setting below can be changed without opening `config.yml`. The change is saved and applied at once.
+
+| Command | Example |
+| :--- | :--- |
+| `/blb setmotd <text>` | `/blb setmotd &aMy Server &7({online}/{max})` |
+| `/blb setport <port\|auto>` | `/blb setport auto` |
+| `/blb setdelay <ms>` | `/blb setdelay 1500` |
+| `/blb setinterface <name\|IP\|auto>` | `/blb setinterface 192.168.0.10` |
+| `/blb debug [on\|off]` | `/blb debug on`. Without `on` or `off`, shows the current state. |
+
+`setinterface` only accepts an adapter that exists on this computer. See [Choosing the network adapter](Configuration#choosing-the-network-adapter).
 
 ## Who can use them
 
@@ -55,4 +70,4 @@ To edit the MOTD:
 | `EXCLUDED` | It is in `network-interface-exclude`. |
 | `INELIGIBLE` | It is off, has no IPv4 address, or does not support multicast. |
 
-On Windows it is normal to see many `INELIGIBLE` entries. They are internal drivers and can be ignored.
+`INELIGIBLE` adapters are hidden unless you add `all`, or unless your configuration chose one of them. On Windows there are usually dozens: they are internal drivers and can be ignored.

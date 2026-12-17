@@ -18,13 +18,13 @@ Se você vem da 2.0.0, apague o arquivo antigo na mão: Paper e Folia tinham arq
 
 ## Da 1.x (Velocity)
 
-Para o Velocity, a versão 2 é outro plugin, então as suas configurações não são importadas.
+A versão 2 é outro plugin, com a sua própria pasta.
 
-1. Apague o arquivo antigo `BetterLANBroadcaster`. Com os dois instalados, o servidor é anunciado duas vezes.
-2. Copie o que precisar de `plugins/betterlanbroadcaster/config.yml` para `plugins/betterlanbroadcasterx/config.yml`.
+1. Apague o arquivo antigo `BetterLANBroadcaster`. Com os dois instalados, o servidor é anunciado duas vezes, e o BLBX avisa.
+2. Ligue o proxy. Na primeira vez, a versão 2.3.0 ou mais nova copia as suas configurações de `plugins/betterlanbroadcaster/config.yml`. O arquivo antigo não é alterado. Um idioma que o BLBX não tem vira `auto`.
 3. Troque a permissão `betterlanbroadcaster.admin` por `betterlanbroadcasterx.admin`.
 
-Os comandos `setmotd`, `setdelay`, `setport`, `setinterface` e `debug` não existem mais. Use o `/blb menu`, ou edite o arquivo e use `/blb reload`.
+Os comandos `setmotd`, `setdelay`, `setport`, `setinterface` e `debug` voltaram na 2.3.0. Veja [[Comandos e menu|Comandos-e-menu]].
 
 ## O que há de novo em cada versão
 
