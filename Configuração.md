@@ -31,6 +31,10 @@ Quase tudo também pode ser mudado dentro do jogo. Veja [[Comandos e menu|Comand
 motd: "&aMeu Servidor &7({online}/{max})"
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/setmotd-pt.png" alt="/blb setmotd com {server} e {version}, e o texto que aparece na lista" width="720" />
+</p>
+
 - `{online}` e `{max}` viram a quantidade de jogadores.
 - `{version}` vira a versão do Minecraft, ou a faixa que o proxy aceita, como `1.7.2-26.2`. Desde a 2.4.0.
 - `{server}` vira o tipo do servidor, como `Paper` ou `Velocity`. Desde a 2.4.0.

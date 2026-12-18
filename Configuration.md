@@ -31,6 +31,10 @@ Most settings can also be changed in game. See [[Commands and menu|Commands-and-
 motd: "&aMy Server &7({online}/{max})"
 ```
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/setmotd-en.png" alt="/blb setmotd using {server} and {version}, and the text shown in the list" width="720" />
+</p>
+
 - `{online}` and `{max}` become the player counts.
 - `{version}` becomes the Minecraft version, or the range a proxy accepts, like `1.7.2-26.2`. Since 2.4.0.
 - `{server}` becomes the server software, like `Paper` or `Velocity`. Since 2.4.0.

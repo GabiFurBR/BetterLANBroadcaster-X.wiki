@@ -2,6 +2,17 @@
 
 Comece pelo `/blb doctor`. Em alguns segundos ele confere os pontos abaixo que dá para ver pelo servidor e diz o que corrigir. Ele não enxerga o computador dos jogadores nem o roteador, então, se não achar nada, continue a partir do passo 3.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/doctor-problem-pt.png" alt="Saída do /blb doctor: o servidor só aceita conexões deste computador, com a solução" width="720" />
+</p>
+
+| | No comando | Significado |
+| :---: | :---: | :--- |
+| <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/icons/ok.svg" alt="Certo" width="20" /> | `●` | Este ponto está certo. |
+| <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/icons/info.svg" alt="Nota" width="20" /> | `○` | Uma observação. Não há nada para corrigir. |
+| <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/icons/warning.svg" alt="Aviso" width="20" /> | `▲` | Pode funcionar, mas algo merece atenção. |
+| <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/icons/problem.svg" alt="Problema" width="20" /> | `✖` | Impede o servidor de aparecer ou os jogadores de entrar. A linha de baixo, com `›`, diz como resolver. |
+
 Ou siga na ordem.
 
 ### 1. O BLBX está transmitindo?

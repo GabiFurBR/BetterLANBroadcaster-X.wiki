@@ -8,6 +8,10 @@
 
 It uses Minecraft's own LAN discovery, the same one used by "Open to LAN" worlds.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/banner-en.png" alt="Without BLBX every player types the address. With BLBX the server shows up by itself." width="900" />
+</p>
+
 ## Start here
 
 1. [[Installation]]: pick the right file for your server. It works right after the first start.
@@ -17,6 +21,20 @@ It uses Minecraft's own LAN discovery, the same one used by "Open to LAN" worlds
 5. [[Updating]]: what changes between versions.
 
 ## Supported platforms
+
+<p>
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/bukkit.svg" alt="Available for Bukkit" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/spigot.svg" alt="Available for Spigot" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/paper.svg" alt="Available for Paper" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/purpur.svg" alt="Available for Purpur" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/folia.svg" alt="Available for Folia" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/sponge.svg" alt="Available for Sponge" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/velocity.svg" alt="Available for Velocity" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/bungeecord.svg" alt="Available for BungeeCord" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/waterfall.svg" alt="Available for Waterfall" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/fabric.svg" alt="Available for Fabric" height="48" />
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/badges/neoforge.svg" alt="Available for NeoForge" height="48" />
+</p>
 
 | Type | Platforms |
 | :--- | :--- |
