@@ -23,7 +23,7 @@ Most settings can also be changed in game. See [[Commands and menu|Commands-and-
 | `update-check` | `true` | Tells the console and administrators about new versions. |
 | `broadcast-delay-ms` | `1500` | Time between announcements, from 50 to 86400000 ms. |
 | `debug` | `false` | Writes extra details to the console. |
-| `metrics-enabled` | `true` | Anonymous [bStats](https://bstats.org/plugin/velocity/BetterLANBroadcaster%20Velocity/34465) usage data. Only collected on Velocity. |
+| `metrics-enabled` | `true` | Anonymous [bStats](https://bstats.org) usage data. Collected on the Bukkit family, Velocity, BungeeCord, Waterfall and Sponge (before 2.4.0, only on Velocity). Sponge must also allow it in `config/sponge/metrics.conf`. |
 
 ## The MOTD
 
@@ -32,6 +32,9 @@ motd: "&aMy Server &7({online}/{max})"
 ```
 
 - `{online}` and `{max}` become the player counts.
+- `{version}` becomes the Minecraft version, or the range a proxy accepts, like `1.7.2-26.2`. Since 2.4.0.
+- `{server}` becomes the server software, like `Paper` or `Velocity`. Since 2.4.0.
+- [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi) placeholders work on Bukkit, Spigot, Paper and Purpur when it is installed, and refresh every 5 seconds. Placeholders that need a player have no value. Not tested on Folia yet. Since 2.4.0.
 - `&` color codes work everywhere: `&a` is green, `&l` is bold.
 - [MiniMessage](https://docs.advntr.dev/minimessage/format.html) tags such as `<red>` work on Paper, Purpur, Folia, Velocity and Sponge.
 - The LAN list only supports Minecraft's 16 classic colors. Any other color becomes the closest one.
