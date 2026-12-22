@@ -101,3 +101,5 @@ Minecraft only listens on the default values. **Changing these makes the server 
 | `multicast-address` | `"224.0.2.60"` |
 | `multicast-port` | `4445` |
 | `ttl` | `1` |
+
+Players with Forge or NeoForge use another address, `ff75:230::60`. BLBX also announces there, and it has no setting.

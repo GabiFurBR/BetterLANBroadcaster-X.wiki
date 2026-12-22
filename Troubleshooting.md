@@ -36,11 +36,27 @@ On the player's computer, add the server by its local IP address, for example `1
 
 ### 4. Is something blocking the announcement?
 
-Announcements are UDP multicast packets to `224.0.2.60`, port `4445`.
+Announcements are UDP multicast packets to port `4445`, on the addresses `224.0.2.60` (IPv4) and `ff75:230::60` (IPv6).
 
 - **Firewall on the player's computer:** allow Java to receive connections on UDP port 4445. On Windows, also set the network as **Private** instead of Public.
 - **Wi-Fi:** guest networks and the router option called "AP isolation" or "client isolation" stop devices from seeing each other.
 - **Different networks:** announcements do not cross routers or VLANs.
+
+## Players with Forge or NeoForge do not see the server
+
+These games look for LAN servers on IPv6. BLBX announces there since version 2.4.2, on all platforms. Check on the server:
+
+- **Version:** BLBX is 2.4.2 or newer.
+- **Address:** `server-ip` in `server.properties` is empty, or the proxy listens on `0.0.0.0`. With a fixed address these players could not join, so BLBX does not announce to them.
+- **IPv6:** it is turned on in the server's computer. If the start command has `-Djava.net.preferIPv4Stack=true`, remove it.
+
+If the server cannot be changed, add `-Djava.net.preferIPv4Stack=true` to the Java arguments of the player's game, in the launcher. The game then looks for servers on IPv4, like Minecraft without mods.
+
+### They see the server, but cannot join
+
+This happens on Linux and macOS, with Forge or NeoForge on Minecraft 1.21.3 or older. The game loses part of the server's address when it starts with `fe80::`, which is common in networks where the router has no IPv6. The error is `Invalid argument` or `No route to host`. Windows does not have this problem.
+
+Add `-Djava.net.preferIPv4Stack=true` to the Java arguments of the player's game, in the launcher. The player can also type the server's IPv4 address in **Direct Connection**.
 
 ## It works on the LAN, but not over a VPN
 

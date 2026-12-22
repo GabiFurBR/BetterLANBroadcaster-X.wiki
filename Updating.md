@@ -8,11 +8,11 @@ Your `config.yml` is kept. New settings use their default value until you change
 
 Since version 2.2.0, the console and administrators are told when a new version is available. To turn this off, set `update-check: false`.
 
-## To 2.4.1
+## To 2.4.2
 
-This version is only for Fabric and NeoForge. The other platforms stay on 2.4.0.
+There is nothing to configure. Players with Forge or NeoForge now see your server too. If they do not, see [Troubleshooting](Troubleshooting#players-with-forge-or-neoforge-do-not-see-the-server).
 
-On servers, nothing changes. In your own game, BLBX now also announces the [worlds you open to LAN](Installation#worlds-opened-to-lan).
+On Fabric and NeoForge, if you come from 2.4.0: in your own game, BLBX now also announces the [worlds you open to LAN](Installation#worlds-opened-to-lan).
 
 ## From 2.0.0 or 2.1.0
 

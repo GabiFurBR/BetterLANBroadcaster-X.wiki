@@ -101,3 +101,5 @@ O Minecraft só escuta nos valores padrão. **Mudar estas opções faz o servido
 | `multicast-address` | `"224.0.2.60"` |
 | `multicast-port` | `4445` |
 | `ttl` | `1` |
+
+Quem joga com Forge ou NeoForge usa outro endereço, `ff75:230::60`. O BLBX também anuncia lá, e não há opção para mudar isso.

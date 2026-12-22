@@ -36,11 +36,27 @@ No computador do jogador, adicione o servidor pelo IP local, por exemplo `192.16
 
 ### 4. Algo está bloqueando o anúncio?
 
-Os anúncios são pacotes UDP multicast para `224.0.2.60`, porta `4445`.
+Os anúncios são pacotes UDP multicast para a porta `4445`, nos endereços `224.0.2.60` (IPv4) e `ff75:230::60` (IPv6).
 
 - **Firewall no computador do jogador:** permita que o Java receba conexões na porta UDP 4445. No Windows, deixe também a rede como **Particular**, e não Pública.
 - **Wi-Fi:** redes de convidados e a opção do roteador chamada "isolamento de AP" ou "isolamento de clientes" impedem que os aparelhos se vejam.
 - **Redes diferentes:** os anúncios não passam por roteadores nem entre VLANs.
+
+## Quem joga com Forge ou NeoForge não vê o servidor
+
+Esses jogos procuram servidores de LAN pelo IPv6. O BLBX anuncia lá desde a versão 2.4.2, em todas as plataformas. Confira no servidor:
+
+- **Versão:** o BLBX é a 2.4.2 ou mais nova.
+- **Endereço:** o `server-ip` do `server.properties` está vazio, ou o proxy escuta em `0.0.0.0`. Com um endereço fixo esses jogadores não conseguiriam entrar, então o BLBX não anuncia para eles.
+- **IPv6:** está ligado no computador do servidor. Se o comando que inicia o servidor tem `-Djava.net.preferIPv4Stack=true`, tire.
+
+Se não der para mudar o servidor, coloque `-Djava.net.preferIPv4Stack=true` nos argumentos Java do jogo do jogador, no launcher. O jogo passa a procurar servidores pelo IPv4, como o Minecraft sem mods.
+
+### Vê o servidor, mas não consegue entrar
+
+Isso acontece no Linux e no macOS, com Forge ou NeoForge no Minecraft 1.21.3 ou mais antigo. O jogo perde uma parte do endereço do servidor quando ele começa com `fe80::`, o que é comum em redes em que o roteador não tem IPv6. O erro é `Invalid argument` ou `No route to host`. O Windows não tem esse problema.
+
+Coloque `-Djava.net.preferIPv4Stack=true` nos argumentos Java do jogo do jogador, no launcher. O jogador também pode digitar o IPv4 do servidor em **Conexão direta**.
 
 ## Funciona na LAN, mas não pela VPN
 
