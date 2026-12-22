@@ -2,6 +2,8 @@
 
 Também dá para escrever `/blbx` ou `/betterlanbroadcaster`.
 
+Os comandos são para servidores. Os mundos abertos para LAN são configurados no [menu do jogo](Instalação#mundos-abertos-para-lan).
+
 | Comando | O que faz |
 | :--- | :--- |
 | `/blb help` | Lista os comandos. |

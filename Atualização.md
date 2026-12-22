@@ -8,6 +8,12 @@ O seu `config.yml` é mantido. Opções novas usam o valor padrão até você mu
 
 Desde a versão 2.2.0, o console e os administradores são avisados quando sai uma versão nova. Para desligar, use `update-check: false`.
 
+## Para a 2.4.1
+
+Esta versão é só para Fabric e NeoForge. As outras plataformas continuam na 2.4.0.
+
+Nos servidores, nada muda. No seu próprio jogo, o BLBX agora também anuncia os [mundos que você abre para a LAN](Instalação#mundos-abertos-para-lan).
+
 ## Da 2.0.0 ou 2.1.0
 
 Essas versões vinham com a transmissão desligada, e a sua configuração continua assim. Use `/blb start` uma vez.

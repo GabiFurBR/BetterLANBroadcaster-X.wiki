@@ -8,6 +8,12 @@ Your `config.yml` is kept. New settings use their default value until you change
 
 Since version 2.2.0, the console and administrators are told when a new version is available. To turn this off, set `update-check: false`.
 
+## To 2.4.1
+
+This version is only for Fabric and NeoForge. The other platforms stay on 2.4.0.
+
+On servers, nothing changes. In your own game, BLBX now also announces the [worlds you open to LAN](Installation#worlds-opened-to-lan).
+
 ## From 2.0.0 or 2.1.0
 
 These versions came with broadcasting turned off, and your configuration still says so. Run `/blb start` once.

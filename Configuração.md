@@ -68,11 +68,29 @@ network-interface-exclude:
 
 O texto precisa ser exatamente igual, mas maiúsculas e minúsculas não fazem diferença.
 
+## Mundos abertos para LAN
+
+No Fabric e no NeoForge, os mundos que você abre para a LAN têm opções próprias, no [menu de LAN do jogo](Instalação#mundos-abertos-para-lan). Elas ficam salvas em `config/betterlanbroadcasterx/lan-world.yml`, dentro da pasta do jogo, e valem para todos os seus mundos.
+
+| No menu | Opção | Padrão |
+| :--- | :--- | :--- |
+| Anunciar este mundo | `broadcast-enabled` | `true` |
+| Texto que aparece na lista | `motd` | `"{player} - {world}"`, como no Minecraft |
+| Rede | `network-interface` | `auto`, todas |
+
+- `{player}` vira o seu nome e `{world}` o nome do mundo. `{online}`, `{max}`, `{version}` e os códigos de cor com `&` também funcionam.
+- A porta é a do próprio menu do Minecraft.
+- Deixe o texto vazio para voltar ao padrão.
+- Para anunciar em todas as redes, menos algumas, edite o arquivo e use `network-interface-exclude`, como mostrado [acima](#escolher-a-placa-de-rede).
+- Se você editar o arquivo na mão com o mundo aberto, abra a tela do BLBX e clique em **Salvar** para aplicar. No Minecraft 26.1, saia do mundo e abra para a LAN de novo.
+
 ## Idiomas
 
 O BLBX vem com 18 idiomas: `en-US`, `pt-BR`, `pt-PT`, `es-ES`, `es-MX`, `fr-FR`, `de-DE`, `it-IT`, `nl-NL`, `pl-PL`, `ru-RU`, `uk-UA`, `tr-TR`, `zh-CN`, `zh-TW`, `ja-JP`, `ko-KR`, `id-ID`.
 
-Para mudar uma mensagem, edite o arquivo do seu idioma na pasta `lang`, ao lado do `config.yml`, e use `/blb reload`.
+Nos menus do jogo, o BLBX segue o idioma do seu jogo.
+
+Para mudar uma mensagem do servidor, edite o arquivo do seu idioma na pasta `lang`, ao lado do `config.yml`, e use `/blb reload`.
 
 ## Configurações avançadas
 

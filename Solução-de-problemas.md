@@ -48,6 +48,15 @@ A VPN precisa transportar multicast. As que imitam uma rede local, como o Radmin
 
 Abra a VPN nos dois computadores e confira se a placa dela aparece no `/blb status`.
 
+## O meu mundo aberto para LAN não aparece
+
+Isto vale para o Fabric e o NeoForge, com o BLBX no [seu próprio jogo](Instalação#mundos-abertos-para-lan).
+
+- Na tela do BLBX, confira se **Anunciar este mundo** está ligado e se a **Rede** está em automática.
+- O seu amigo precisa sair da tela Multijogador e abrir de novo.
+- Se ele consegue entrar pelo IP, mas não vê o mundo, algo está bloqueando o anúncio: veja o [passo 4](#4-algo-está-bloqueando-o-anúncio).
+- Se o botão do BLBX não está no menu, confira se o arquivo está na pasta `mods` do jogo que você abriu. Outro mod que troca o menu de LAN também pode esconder o botão. O anúncio funciona mesmo sem ele.
+
 ## Não funciona no Docker
 
 A rede padrão do Docker não deixa o multicast sair do contêiner. No Linux, rode o contêiner com `network_mode: host`.

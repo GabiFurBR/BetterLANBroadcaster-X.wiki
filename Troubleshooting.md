@@ -48,6 +48,15 @@ The VPN must carry multicast. VPNs that imitate a local network, such as Radmin 
 
 Open the VPN on both computers and check that its adapter is listed in `/blb status`.
 
+## My world opened to LAN does not appear
+
+This is about Fabric and NeoForge, with BLBX in [your own game](Installation#worlds-opened-to-lan).
+
+- In the BLBX screen, check that **Announce this world** is on and that **Network** is on automatic.
+- Your friend has to leave the Multiplayer screen and open it again.
+- If your friend can join by IP but does not see the world, something is blocking the announcement: see [step 4](#4-is-something-blocking-the-announcement).
+- If the BLBX button is not in the menu, check that the file is in the `mods` folder of the game you opened. Another mod that replaces the LAN menu can also hide the button. The announcement works even without it.
+
 ## It does not work in Docker
 
 Docker's default network does not let multicast out of the container. On Linux, run the container with `network_mode: host`.

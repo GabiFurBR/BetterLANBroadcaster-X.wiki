@@ -6,7 +6,7 @@
 
 **BetterLANBroadcasterX (BLBX)** shows your Minecraft server in the **Multiplayer** screen of everyone on the same local network. Players do not type an IP address and do not install anything.
 
-It uses Minecraft's own LAN discovery, the same one used by "Open to LAN" worlds.
+It uses Minecraft's own LAN discovery, the same one used by "Open to LAN" worlds. On Fabric and NeoForge, you can also use it in your own game: see [Worlds opened to LAN](Installation#worlds-opened-to-lan).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/banner-en.png" alt="Without BLBX every player types the address. With BLBX the server shows up by itself." width="900" />

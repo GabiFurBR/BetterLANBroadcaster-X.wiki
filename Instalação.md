@@ -25,6 +25,24 @@ Você também pode usar `/blb status` no servidor. Ele deve mostrar `RUNNING` e 
 
 Se o servidor não aparecer, veja [[Solução de problemas|Solução-de-problemas]].
 
+## Mundos abertos para LAN
+
+Não tem servidor? Desde a 2.4.1, os arquivos do Fabric e do NeoForge também funcionam no seu próprio jogo, nos mundos que você abre para a LAN. Só você precisa do BLBX. Seus amigos não instalam nada.
+
+1. Coloque o arquivo na pasta `mods` do seu jogo. O **Fabric** também precisa do [Fabric API](https://modrinth.com/mod/fabric-api).
+2. Abra o seu mundo, pause e escolha **Abrir em LAN**. No Minecraft 26.3 ou mais novo, escolha **Opções do mundo...**.
+3. Clique em **Anúncio na LAN (BLBX)...** para mudar o texto, escolher a rede ou desligar o anúncio.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GabiFurBR/BetterLANBroadcaster-X/main/assets/cards/lan-world-pt.png" alt="A tela do BLBX no jogo: anunciar este mundo, texto que aparece na lista, prévia e rede" width="720" />
+</p>
+
+O mundo é anunciado em todas as suas redes, incluindo VPNs que se comportam como uma LAN, como o Radmin VPN. O Minecraft sozinho usa só uma. Se o BLBX não conseguir anunciar, o Minecraft anuncia como sempre.
+
+No Minecraft 26.1, o jogo esconde esse menu enquanto o mundo está aberto, então escolha as opções antes.
+
+Veja [as opções](Configuração#mundos-abertos-para-lan).
+
 ## Usa proxy?
 
 Instale o BLBX só no Velocity, BungeeCord ou Waterfall. Se ele também estiver nos servidores atrás do proxy, os jogadores vão ver esses servidores na lista e podem tentar entrar direto neles.
@@ -40,5 +58,6 @@ Instale o BLBX só no Velocity, BungeeCord ou Waterfall. Se ele também estiver 
 | Sponge | 1.21.10 |
 | Fabric | 26.1.2, 26.2, 26.3, 26.4 |
 | NeoForge | 26.1.2, 26.2, 26.3, 26.4 (beta) |
+| Mundos abertos para LAN (Fabric e NeoForge) | 26.1, 26.1.2, 26.2, 26.3, 26.4.1 |
 
 O arquivo do Bukkit é feito para o Minecraft 1.18 ou mais novo. Versões que ainda precisam de Java 8 ou 11 não são suportadas.
